@@ -7,8 +7,9 @@ This application was initially generated from JHipster which I am planning to up
  - AngularJS application stack suitable for large scale application and it is scalable
  - Modular and flat package structure as much as possible
  - Use of Webpack / JSPM
+ - Use typescript
  - Achieve lazy loading
- - Finally upgrade to Angular 2
+ - Finally upgrade to Angular 2 and if possible, the new angular router
  
 I might backtrack and take different approaches during this process to understand better and identify suitable path to reach the above outcomes.
 
